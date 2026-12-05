@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2026-12-05.1",
+  "id": "sample-europe",
+  "sample": true,
+  "leagues": [
+    { "id": "la-liga", "name": "LaLiga", "country": "España", "region": { "latitude": 40.4, "longitude": -3.7, "latitudeDelta": 9, "longitudeDelta": 10 } },
+    { "id": "premier-league", "name": "Premier League", "country": "Inglaterra", "region": { "latitude": 53.4, "longitude": -2.6, "latitudeDelta": 5, "longitudeDelta": 6 } }
+  ],
+  "teams": [
+    { "id": "real-madrid", "name": "Real Madrid", "shortName": "RMA", "color": "#6454a4" },
+    { "id": "athletic", "name": "Athletic Club", "shortName": "ATH", "color": "#c53744" },
+    { "id": "liverpool", "name": "Liverpool FC", "shortName": "LIV", "color": "#c52b3a" },
+    { "id": "manchester-united", "name": "Manchester United", "shortName": "MUN", "color": "#b63827" }
+  ],
+  "stadiums": [
+    { "id": "bernabeu", "name": "Santiago Bernabéu", "city": "Madrid", "country": "España", "latitude": 40.4531, "longitude": -3.6883, "opened": 1947, "capacity": null, "history": "Se inauguró el 14 de diciembre de 1947 con el nombre de Nuevo Chamartín.", "sourceUrl": "https://www.realmadrid.com/static/sobre-el-real-madrid/historia/futbol/1941-1950/", "reviewedAt": "2026-12-05" },
+    { "id": "san-mames", "name": "San Mamés", "city": "Bilbao", "country": "España", "latitude": 43.2642, "longitude": -2.9494, "opened": 2013, "capacity": null, "history": "El nuevo San Mamés tomó el relevo de la antigua Catedral en 2013, tras un siglo de historia del campo anterior.", "sourceUrl": "https://sanmames.athletic-club.eus/san-mames/", "reviewedAt": "2026-12-05" },
+    { "id": "anfield", "name": "Anfield", "city": "Liverpool", "country": "Inglaterra", "latitude": 53.4308, "longitude": -2.9608, "opened": 1884, "capacity": null, "history": "El campo abrió en 1884. Su historia precede a la fundación del Liverpool FC.", "sourceUrl": "https://backend.liverpoolfc.com/sites/default/files/2025-04/access-guide-anfield_7aab9c358af92095aa2a858f1b269c21.pdf", "reviewedAt": "2026-12-05" },
+    { "id": "old-trafford", "name": "Old Trafford", "city": "Manchester", "country": "Inglaterra", "latitude": 53.4631, "longitude": -2.2913, "opened": 1910, "capacity": null, "history": "Manchester United se trasladó a Old Trafford en 1910. El estadio abrió el 19 de febrero de ese año.", "sourceUrl": "https://ir.manutd.com/company-information/history.aspx", "reviewedAt": "2026-12-05" }
+  ],
+  "memberships": [
+    { "leagueId": "la-liga", "teamId": "real-madrid", "season": "demo" },
+    { "leagueId": "la-liga", "teamId": "athletic", "season": "demo" },
+    { "leagueId": "premier-league", "teamId": "liverpool", "season": "demo" },
+    { "leagueId": "premier-league", "teamId": "manchester-united", "season": "demo" }
+  ],
+  "tenancies": [
+    { "teamId": "real-madrid", "stadiumId": "bernabeu", "validFrom": null, "validTo": null },
+    { "teamId": "athletic", "stadiumId": "san-mames", "validFrom": null, "validTo": null },
+    { "teamId": "liverpool", "stadiumId": "anfield", "validFrom": null, "validTo": null },
+    { "teamId": "manchester-united", "stadiumId": "old-trafford", "validFrom": null, "validTo": null }
+  ]
+}
